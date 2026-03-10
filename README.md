@@ -2,8 +2,6 @@
 
 A modern, responsive, and beautifully animated web application built for a premier childcare center. This project serves as a comprehensive frontend portfolio piece, showcasing a robust architecture using **Next.js (App Router)**, **React**, and **Tailwind CSS**. It emphasizes performance, accessibility, and a highly engaging user experience.
 
-![Dammy's Daycare Preview](https://via.placeholder.com/1200x600/5ABFF2/FFFFFF?text=Dammy%27s+Daycare+-+A+Modern+Next.js+Web+Application)
-
 ## 📖 Project Overview
 
 **Dammy's Daycare** is a conceptual multi-page website designed for a modern childcare facility. The primary objective of this project was to build a production-ready marketing website from scratch that not only looks playful, welcoming, and vibrant but also adheres to the highest standards of modern web development.
