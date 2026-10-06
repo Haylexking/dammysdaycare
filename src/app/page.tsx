@@ -130,9 +130,9 @@ export default function Home() {
                     <p className="text-sm text-gray-500">Comprehensive guide for new families</p>
                   </div>
                 </div>
-                <button className="w-full bg-white text-sky-600 font-bold py-2 rounded-lg border border-sky-200 hover:bg-sky-50 transition-colors">
-                  Download PDF
-                </button>
+                <Link href="/parent-resources#downloads" className="w-full block text-center bg-white text-sky-600 font-bold py-2 rounded-lg border border-sky-200 hover:bg-sky-50 transition-colors">
+                  View Handbook &amp; Guides
+                </Link>
               </div>
 
               <Link href="/parent-resources" className="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-8 rounded-full transition-colors shadow-md inline-block text-center">

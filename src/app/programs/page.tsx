@@ -1,6 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import ProgramsDetail from '@/components/ProgramsDetail';
 import { Star, ShieldCheck, Clock, Heart } from 'lucide-react';
+
+export const metadata: Metadata = {
+    title: 'Our Programs',
+    description: "Explore age-appropriate childcare programs at Dammy's Daycare: Infant Care, Toddler Program, Preschool, After-School Care, and Summer Camp in London, ON.",
+};
 
 export default function Programs() {
     return (

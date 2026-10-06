@@ -65,20 +65,31 @@ export default function Footer() {
                                     <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg>
-                                <span>75 Ann Street,<br />London, Ontario, Canada.</span>
+                                <a
+                                    href="https://www.google.com/maps/search/?api=1&query=75+Ann+Street,+London,+Ontario,+Canada"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:text-yellow-200 transition-colors"
+                                >
+                                    75 Ann Street,<br />London, Ontario, Canada.
+                                </a>
                             </li>
                             <li className="flex items-center gap-3">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0 text-yellow-200">
                                     <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path>
                                 </svg>
-                                <span>+1(819) 593-7039</span>
+                                <a href="tel:+18195937039" className="hover:text-yellow-200 transition-colors">
+                                    +1(819) 593-7039
+                                </a>
                             </li>
                             <li className="flex items-center gap-3">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0 text-yellow-200">
                                     <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
                                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 </svg>
-                                <span>hello@dammysdaycare.com</span>
+                                <a href="mailto:alexakerele24@gmail.com" className="hover:text-yellow-200 transition-colors break-all">
+                                    alexakerele24@gmail.com
+                                </a>
                             </li>
                         </ul>
                     </div>
@@ -88,10 +99,16 @@ export default function Footer() {
                         <h3 className="text-xl font-bold mb-6 text-yellow-200">Find Us</h3>
                         <div className="bg-white/10 p-2 rounded-xl">
                             <div className="bg-gray-200 w-full h-40 rounded-lg flex items-center justify-center text-gray-500 overflow-hidden relative">
-                                {/* Ensure next/image could be used, but for now stick to img since domain configuration isn't done */}
-                                <img alt="Map" className="w-full h-full object-cover opacity-80" src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=400" />
+                                <img alt="Location map preview" className="w-full h-full object-cover opacity-80" src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=400" />
                                 <div className="absolute inset-0 flex items-center justify-center bg-black/10">
-                                    <button className="bg-white text-gray-800 text-xs font-bold px-3 py-1 rounded shadow-sm">View Map</button>
+                                    <a
+                                        href="https://www.google.com/maps/search/?api=1&query=75+Ann+Street,+London,+Ontario,+Canada"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="bg-white hover:bg-yellow-300 text-gray-800 text-xs font-bold px-3 py-1.5 rounded shadow-md transition-colors"
+                                    >
+                                        View on Google Maps
+                                    </a>
                                 </div>
                             </div>
                         </div>

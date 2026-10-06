@@ -37,38 +37,33 @@ export default function TestimonialSlider() {
         return () => clearInterval(interval);
     }, []);
 
+    const activeItem = testimonials[activeIndex];
+
     return (
         <div className="max-w-4xl mx-auto relative animate-on-scroll delay-200 is-visible">
-            <div className="overflow-hidden p-4 relative min-h-[350px]">
-                {testimonials.map((testimonial, index) => {
-                    const isActive = index === activeIndex;
-
-                    return (
-                        <div
-                            key={testimonial.id}
-                            className={`bg-white rounded-3xl p-8 md:p-12 shadow-xl border-t-8 border-yellow-400 transition-opacity duration-500 absolute inset-0 ${isActive ? 'opacity-100 relative z-10' : 'opacity-0 pointer-events-none'
-                                }`}
-                        >
-                            <div className="flex justify-center mb-6">
-                                {[1, 2, 3, 4, 5].map((star) => (
-                                    <Star key={star} size={24} className="text-yellow-400 fill-current" />
-                                ))}
-                            </div>
-                            <p className="text-xl md:text-2xl text-gray-700 italic mb-8 font-light leading-relaxed">
-                                "{testimonial.quote}"
-                            </p>
-                            <div className="flex flex-col items-center">
-                                <div className="w-16 h-16 bg-gray-200 rounded-full mb-3 flex items-center justify-center text-2xl font-bold text-gray-500">
-                                    {testimonial.authorInitials}
-                                </div>
-                                <h4 className="font-bold text-gray-900 text-lg">{testimonial.authorName}</h4>
-                                <p className="text-sky-500">{testimonial.authorRole}</p>
-                            </div>
+            <div className="p-2 sm:p-4">
+                <div
+                    key={activeItem.id}
+                    className="bg-white rounded-3xl p-6 sm:p-10 md:p-12 shadow-xl border-t-8 border-yellow-400 transition-all duration-500"
+                >
+                    <div className="flex justify-center mb-6">
+                        {[1, 2, 3, 4, 5].map((star) => (
+                            <Star key={star} size={24} className="text-yellow-400 fill-current" />
+                        ))}
+                    </div>
+                    <p className="text-lg sm:text-xl md:text-2xl text-gray-700 italic mb-8 font-light leading-relaxed">
+                        &quot;{activeItem.quote}&quot;
+                    </p>
+                    <div className="flex flex-col items-center">
+                        <div className="w-16 h-16 bg-sky-100 text-sky-700 rounded-full mb-3 flex items-center justify-center text-2xl font-bold shadow-inner">
+                            {activeItem.authorInitials}
                         </div>
-                    );
-                })}
+                        <h4 className="font-bold text-gray-900 text-lg">{activeItem.authorName}</h4>
+                        <p className="text-sky-500 font-medium">{activeItem.authorRole}</p>
+                    </div>
+                </div>
             </div>
-            <div className="flex justify-center gap-3 mt-8">
+            <div className="flex justify-center gap-3 mt-6 sm:mt-8">
                 {testimonials.map((_, index) => (
                     <button
                         key={index}

@@ -78,7 +78,9 @@ export default function Contact() {
                                 <Phone size={24} />
                             </div>
                             <h3 className="text-xl font-bold text-gray-800 mb-2">Call Us</h3>
-                            <p className="text-gray-700 font-medium mb-2">(555) 123-4567</p>
+                            <a href="tel:+18195937039" className="text-gray-700 font-medium mb-2 block hover:text-sky-500 transition-colors">
+                                +1(819) 593-7039
+                            </a>
                             <p className="text-sm text-gray-500">Best for time-sensitive questions</p>
                         </div>
                         {/* Email Us */}
@@ -87,7 +89,9 @@ export default function Contact() {
                                 <Mail size={24} />
                             </div>
                             <h3 className="text-xl font-bold text-gray-800 mb-2">Email Us</h3>
-                            <p className="text-gray-700 font-medium mb-2">hello@dammysdaycare.com</p>
+                            <a href="mailto:alexakerele24@gmail.com" className="text-gray-700 font-medium mb-2 block hover:text-sky-500 transition-colors break-all">
+                                alexakerele24@gmail.com
+                            </a>
                             <p className="text-sm text-gray-500">Usually reply within 1-2 business days</p>
                         </div>
                         {/* Visit Us */}
@@ -96,7 +100,14 @@ export default function Contact() {
                                 <MapPin size={24} />
                             </div>
                             <h3 className="text-xl font-bold text-gray-800 mb-2">Visit Us</h3>
-                            <p className="text-gray-700 font-medium mb-2">123 Sunshine Avenue, Joyful City, ST 12345</p>
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&query=75+Ann+Street,+London,+Ontario,+Canada"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-gray-700 font-medium mb-2 block hover:text-sky-500 transition-colors"
+                            >
+                                75 Ann Street, London, Ontario, Canada.
+                            </a>
                             <p className="text-sm text-gray-500">Tours available by appointment</p>
                         </div>
                     </div>
@@ -129,7 +140,7 @@ export default function Contact() {
                                     <input
                                         id="email"
                                         className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-sky-400 focus:outline-none transition-colors"
-                                        placeholder="john@example.com"
+                                        placeholder="alexakerele24@gmail.com"
                                         type="email"
                                         name="email"
                                         required
@@ -142,7 +153,7 @@ export default function Contact() {
                                     <input
                                         id="phone"
                                         className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-sky-400 focus:outline-none transition-colors"
-                                        placeholder="(555) 123-4567"
+                                        placeholder="+1(819) 593-7039"
                                         type="tel"
                                         name="phone"
                                     />
@@ -204,7 +215,7 @@ export default function Contact() {
                     <div className="text-center mb-12 animate-on-scroll is-visible">
                         <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4 font-heading">Visit Our Location</h2>
                         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                            Conveniently located in the heart of Joyful City with easy access to public transportation and ample parking.
+                            Conveniently located in London, Ontario with easy access to public transportation and ample parking.
                         </p>
                     </div>
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center animate-on-scroll delay-200 is-visible">
@@ -217,8 +228,8 @@ export default function Contact() {
                                     </div>
                                     <div>
                                         <h3 className="font-bold text-gray-800 text-lg mb-2">Address</h3>
-                                        <p className="text-gray-700">123 Sunshine Avenue</p>
-                                        <p className="text-gray-700">Joyful City, ST 12345</p>
+                                        <p className="text-gray-700">75 Ann Street</p>
+                                        <p className="text-gray-700">London, Ontario, Canada</p>
                                     </div>
                                 </div>
                             </div>
@@ -230,7 +241,7 @@ export default function Contact() {
                                     </div>
                                     <div>
                                         <h3 className="font-bold text-gray-800 text-lg mb-2">Parking Information</h3>
-                                        <p className="text-gray-700">Free on-site parking available for parents. Designated drop-off and pick-up zones at the front entrance.</p>
+                                        <p className="text-gray-700">Dedicated parking available for parents and visitors with easy drop-off and pick-up zones.</p>
                                     </div>
                                 </div>
                             </div>
@@ -242,29 +253,30 @@ export default function Contact() {
                                     </div>
                                     <div>
                                         <h3 className="font-bold text-gray-800 text-lg mb-2">Public Transport</h3>
-                                        <p className="text-gray-700">Bus routes 15, 23, and 42 stop within 2 blocks. Metro Green Line station is a 5-minute walk.</p>
+                                        <p className="text-gray-700">Easily accessible by London Transit Commission (LTC) routes connecting downtown and university corridors.</p>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        {/* Map Placeholder */}
+                        {/* Map Preview */}
                         <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                             <div className="bg-gray-200 w-full aspect-[4/3] flex items-center justify-center text-gray-500 relative overflow-hidden">
-                                {/* eslint-disable-next-line @next/next/no-img-element */}
                                 <img
-                                    alt="Map location"
+                                    alt="Map location preview"
                                     className="w-full h-full object-cover"
                                     src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800"
                                 />
-                                <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-sky-100 to-purple-100 opacity-90">
-                                    <MapPin size={48} className="text-sky-500 mb-4" />
-                                    <p className="text-gray-600 font-medium text-center px-4">Interactive Map Placeholder</p>
-                                    <Link
-                                        href="#"
-                                        className="mt-4 bg-white text-gray-800 font-bold px-6 py-2 rounded-full shadow-lg hover:shadow-xl transition-all inline-block"
+                                <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-sky-900/60 to-purple-900/60 backdrop-blur-[2px]">
+                                    <MapPin size={48} className="text-yellow-400 mb-2 drop-shadow-md" />
+                                    <p className="text-white font-bold text-center px-4 text-lg">75 Ann Street, London, ON</p>
+                                    <a
+                                        href="https://www.google.com/maps/search/?api=1&query=75+Ann+Street,+London,+Ontario,+Canada"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="mt-4 bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold px-6 py-2.5 rounded-full shadow-lg hover:shadow-xl transition-all inline-block"
                                     >
-                                        Get Directions
-                                    </Link>
+                                        Open in Google Maps
+                                    </a>
                                 </div>
                             </div>
                         </div>

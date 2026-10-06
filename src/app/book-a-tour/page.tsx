@@ -207,7 +207,7 @@ export default function BookATour() {
                                                 </label>
                                                 <input
                                                     className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-sky-400 focus:outline-none transition-colors"
-                                                    placeholder="your.email@example.com"
+                                                    placeholder="alexakerele24@gmail.com"
                                                     type="email"
                                                     required
                                                 />
@@ -218,7 +218,7 @@ export default function BookATour() {
                                                 </label>
                                                 <input
                                                     className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-sky-400 focus:outline-none transition-colors"
-                                                    placeholder="(555) 123-4567"
+                                                    placeholder="+1(819) 593-7039"
                                                     type="tel"
                                                     required
                                                 />
@@ -357,13 +357,13 @@ export default function BookATour() {
                                         Have questions before booking? We&apos;re here to help!
                                     </p>
                                     <div className="space-y-3">
-                                        <a href="tel:5551234567" className="flex items-center gap-3 text-gray-700 hover:text-sky-500 transition-colors">
+                                        <a href="tel:+18195937039" className="flex items-center gap-3 text-gray-700 hover:text-sky-500 transition-colors">
                                             <Phone size={18} />
-                                            <span className="text-sm">(555) 123-4567</span>
+                                            <span className="text-sm">+1(819) 593-7039</span>
                                         </a>
-                                        <a href="mailto:hello@dammysdaycare.com" className="flex items-center gap-3 text-gray-700 hover:text-sky-500 transition-colors">
+                                        <a href="mailto:alexakerele24@gmail.com" className="flex items-center gap-3 text-gray-700 hover:text-sky-500 transition-colors">
                                             <Mail size={18} />
-                                            <span className="text-sm">hello@dammysdaycare.com</span>
+                                            <span className="text-sm">alexakerele24@gmail.com</span>
                                         </a>
                                     </div>
                                 </div>

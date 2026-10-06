@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Download, Eye, Apple, CalendarDays, Lock, Shield, Thermometer, Sparkles, CircleAlert, FileText, BookOpen, Heart, CircleCheckBig, Users, Bell, MessageCircle, Phone, Mail, Send } from 'lucide-react';
+import { Download, Eye, Apple, CalendarDays, Lock, Shield, Thermometer, Sparkles, CircleAlert, FileText, BookOpen, Heart, CircleCheckBig, Users, Bell, MessageCircle, Phone, Mail, Send, Clock } from 'lucide-react';
 import ScheduleTabs from '@/components/ScheduleTabs';
 import ResourcesAccordion, { FAQItem } from '@/components/ResourcesAccordion';
 
@@ -50,8 +50,6 @@ const parentFaqs: FAQItem[] = [
     }
 ];
 
-import { Clock } from 'lucide-react';
-
 export default function ParentResources() {
     return (
         <main>
@@ -70,7 +68,7 @@ export default function ParentResources() {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Link
-                                href="#"
+                                href="#downloads"
                                 className="bg-yellow-400 hover:bg-yellow-500 text-gray-900 text-lg font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2"
                             >
                                 <Download size={20} />
@@ -148,7 +146,7 @@ export default function ParentResources() {
                                 </ul>
                             </div>
                             <Link
-                                href="#"
+                                href="#downloads"
                                 className="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-full transition-all flex items-center gap-2 w-max"
                             >
                                 <Download size={20} />
@@ -317,7 +315,7 @@ export default function ParentResources() {
                     </div>
                     <div className="text-center">
                         <Link
-                            href="#"
+                            href="#downloads"
                             className="inline-flex items-center gap-2 text-sky-500 font-bold hover:text-sky-600 transition-colors group"
                         >
                             View Full Health &amp; Safety Policy (PDF)
@@ -345,7 +343,7 @@ export default function ParentResources() {
             </section>
 
             {/* Downloads & Forms Section */}
-            <section className="py-20 bg-white">
+            <section id="downloads" className="py-20 bg-white">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center mb-12 animate-on-scroll is-visible">
                         <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4 font-heading">
@@ -373,11 +371,11 @@ export default function ParentResources() {
                                 <h3 className="text-xl font-bold text-gray-900 mb-2">{form.title}</h3>
                                 <p className="text-gray-600 text-sm mb-6">{form.desc}</p>
                                 <Link
-                                    href="#"
+                                    href="/contact"
                                     className="w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-2 rounded-lg transition-colors flex items-center justify-center gap-2"
                                 >
                                     <Download size={18} />
-                                    Download PDF
+                                    Request PDF Copy
                                 </Link>
                             </div>
                         ))}
@@ -443,11 +441,11 @@ export default function ParentResources() {
                             Contact Us
                         </Link>
                         <a
-                            href="tel:+15551234567"
+                            href="tel:+18195937039"
                             className="bg-white hover:bg-gray-50 border-2 border-gray-200 text-gray-800 text-lg font-bold py-4 px-8 rounded-full shadow-lg transition-all flex items-center justify-center gap-2"
                         >
                             <Phone size={20} />
-                            Call (555) 123-4567
+                            Call +1(819) 593-7039
                         </a>
                     </div>
                 </div>

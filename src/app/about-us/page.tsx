@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Star, ShieldCheck, BookOpen, Heart, Users } from 'lucide-react';
+
+export const metadata: Metadata = {
+    title: 'About Us',
+    description: "Learn about Dammy's Daycare mission, our dedicated team, and our commitment to safety and early childhood education in London, Ontario.",
+};
 
 export default function AboutUs() {
     return (

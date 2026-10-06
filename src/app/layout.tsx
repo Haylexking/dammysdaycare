@@ -16,8 +16,30 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dammy's Daycare",
-  description: 'Where Safety, Learning, and Fun Come Together.',
+  title: {
+    default: "Dammy's Daycare | Early Learning & Childcare in London, ON",
+    template: "%s | Dammy's Daycare",
+  },
+  description:
+    "Where Safety, Learning, and Fun Come Together. Dedicated licensed childcare in London, Ontario for infants, toddlers, and preschoolers.",
+  keywords: [
+    "Dammy's Daycare",
+    "Daycare London Ontario",
+    "Childcare London ON",
+    "Early Childhood Education",
+    "Infant Care",
+    "Toddler Program",
+    "Preschool London ON",
+  ],
+  authors: [{ name: "Dammy's Daycare" }],
+  openGraph: {
+    title: "Dammy's Daycare | Early Learning & Childcare in London, ON",
+    description:
+      "Where Safety, Learning, and Fun Come Together. Nurturing young minds in a safe, loving environment.",
+    type: "website",
+    locale: "en_CA",
+    siteName: "Dammy's Daycare",
+  },
 };
 
 export default function RootLayout({

@@ -177,9 +177,9 @@ export default function Admissions() {
                             <div>Fee Range</div>
                         </div>
                         {[
-                            { group: 'Infants (6-12 months)', types: ['Full-time', 'Part-time'] },
-                            { group: 'Toddlers (1-2 years)', types: ['Full-time', 'Part-time'] },
-                            { group: 'Preschool (3-5 years)', types: ['Full-time', 'Part-time', 'Half-day'] },
+                            { group: 'Infants (6-12 months)', types: ['Full-time', 'Part-time'], fee: '$275 - $320/week' },
+                            { group: 'Toddlers (1-2 years)', types: ['Full-time', 'Part-time'], fee: '$240 - $285/week' },
+                            { group: 'Preschool (3-5 years)', types: ['Full-time', 'Part-time', 'Half-day'], fee: '$210 - $260/week' },
                         ].map((row, idx) => (
                             <div key={idx} className={`grid grid-cols-1 md:grid-cols-3 gap-4 p-6 border-b border-gray-200 last:border-b-0 ${idx % 2 === 0 ? 'bg-gray-50' : 'bg-white'}`}>
                                 <div className="font-bold text-gray-800">{row.group}</div>
@@ -188,7 +188,7 @@ export default function Admissions() {
                                         <span key={type} className="inline-block bg-sky-100 text-sky-700 px-2 py-1 rounded text-sm mb-1">{type}</span>
                                     ))}
                                 </div>
-                                <div className="text-lg font-bold text-sky-600">-/week</div>
+                                <div className="text-lg font-bold text-sky-600">{row.fee}</div>
                             </div>
                         ))}
                     </div>
@@ -196,15 +196,15 @@ export default function Admissions() {
                         <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-lg flex items-start gap-3 flex-1">
                             <Info className="text-yellow-600 flex-shrink-0 mt-1" size={20} />
                             <p className="text-gray-700 text-sm">
-                                <strong>Sibling Discount:</strong> Receive 10% off for second child and 15% off for third+ children enrolled simultaneously.
+                                <strong>Sibling Discount:</strong> Receive 10% off for second child and 15% off for third+ children enrolled simultaneously. Subsidies accepted.
                             </p>
                         </div>
                         <Link
-                            href="#"
+                            href="#enrollment-form"
                             className="bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-6 rounded-full transition-colors shadow-md flex items-center gap-2 whitespace-nowrap inline-block"
                         >
                             <Download size={20} className="inline mr-2" />
-                            Download Full Fee Guide (PDF)
+                            Request Full Fee Guide
                         </Link>
                     </div>
                 </div>
@@ -219,23 +219,23 @@ export default function Admissions() {
                     </div>
                     <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
                         {[
-                            { title: 'Next Enrollment Cycle Opens', date: 'March 1, 2024', Icon: Calendar, theme: 'sky' },
-                            { title: 'Open House / Tour Day', date: 'March 15, 2024', Icon: Eye, theme: 'purple' },
-                            { title: 'Spring Term Start Date', date: 'April 1, 2024', Icon: CircleCheck, theme: 'green' },
-                            { title: 'Holiday Closure - Memorial Day', date: 'May 27, 2024', Icon: CircleAlert, theme: 'orange' }
+                            { title: 'Next Enrollment Cycle Opens', date: 'March 1, 2026', Icon: Calendar, theme: 'sky' as const },
+                            { title: 'Open House / Tour Day', date: 'March 15, 2026', Icon: Eye, theme: 'purple' as const },
+                            { title: 'Spring Term Start Date', date: 'April 1, 2026', Icon: CircleCheck, theme: 'green' as const },
+                            { title: 'Holiday Closure - Victoria Day', date: 'May 18, 2026', Icon: CircleAlert, theme: 'orange' as const }
                         ].map((event, idx) => {
-                            const themeClasses = {
-                                sky: 'border-sky-200 bg-sky-50 text-sky-500',
-                                purple: 'border-purple-200 bg-purple-50 text-purple-500',
-                                green: 'border-green-200 bg-green-50 text-green-500',
-                                orange: 'border-orange-200 bg-orange-50 text-orange-500'
+                            const themeStyles = {
+                                sky: { card: 'border-sky-200 bg-sky-50', icon: 'text-sky-500' },
+                                purple: { card: 'border-purple-200 bg-purple-50', icon: 'text-purple-500' },
+                                green: { card: 'border-green-200 bg-green-50', icon: 'text-green-500' },
+                                orange: { card: 'border-orange-200 bg-orange-50', icon: 'text-orange-500' }
                             }[event.theme];
 
                             return (
-                                <div key={idx} className={`border-2 rounded-xl p-6 hover:shadow-md transition-shadow animate-on-scroll is-visible border-${event.theme}-200 bg-${event.theme}-50`}>
+                                <div key={idx} className={`border-2 rounded-xl p-6 hover:shadow-md transition-shadow animate-on-scroll is-visible ${themeStyles.card}`}>
                                     <div className="flex items-start gap-4">
                                         <div className="flex-shrink-0 bg-white p-3 rounded-lg shadow-sm">
-                                            <event.Icon size={20} className={`text-${event.theme}-500`} />
+                                            <event.Icon size={20} className={themeStyles.icon} />
                                         </div>
                                         <div className="flex-1">
                                             <h3 className="text-lg font-bold text-gray-800 mb-2">{event.title}</h3>
@@ -282,7 +282,7 @@ export default function Admissions() {
                                         <input
                                             required
                                             className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-sky-400 focus:outline-none transition-colors"
-                                            placeholder="john@example.com"
+                                            placeholder="alexakerele24@gmail.com"
                                             type="email"
                                             name="email"
                                         />
@@ -294,7 +294,7 @@ export default function Admissions() {
                                         <input
                                             required
                                             className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-sky-400 focus:outline-none transition-colors"
-                                            placeholder="(555) 123-4567"
+                                            placeholder="+1(819) 593-7039"
                                             type="tel"
                                             name="phone"
                                         />
